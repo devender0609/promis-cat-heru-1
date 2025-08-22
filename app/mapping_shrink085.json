@@ -1,0 +1,68 @@
+{
+  "built_at": "Fri Aug 22 14:35:06 2025",
+  "method": "centered_shrink",
+  "alpha": 0.9,
+  "note": "Linked T \u2248 50 + alpha*(shortform_T \u2212 50), clamped to [20,80]",
+  "domains": {
+    "Physical Function": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    },
+    "Pain Interference": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    },
+    "Ability to Participate in Social Roles": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    },
+    "Anxiety": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    },
+    "Depression": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    }
+  }
+}
